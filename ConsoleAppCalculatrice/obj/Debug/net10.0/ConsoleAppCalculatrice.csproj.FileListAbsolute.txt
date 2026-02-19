@@ -1,0 +1,14 @@
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\bin\Debug\net10.0\ConsoleAppCalculatrice.exe
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\bin\Debug\net10.0\ConsoleAppCalculatrice.deps.json
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\bin\Debug\net10.0\ConsoleAppCalculatrice.runtimeconfig.json
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\bin\Debug\net10.0\ConsoleAppCalculatrice.dll
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\bin\Debug\net10.0\ConsoleAppCalculatrice.pdb
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\obj\Debug\net10.0\ConsoleAppCalculatrice.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\obj\Debug\net10.0\ConsoleAppCalculatrice.AssemblyInfoInputs.cache
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\obj\Debug\net10.0\ConsoleAppCalculatrice.AssemblyInfo.cs
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\obj\Debug\net10.0\ConsoleAppCalculatrice.csproj.CoreCompileInputs.cache
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\obj\Debug\net10.0\ConsoleAppCalculatrice.dll
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\obj\Debug\net10.0\refint\ConsoleAppCalculatrice.dll
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\obj\Debug\net10.0\ConsoleAppCalculatrice.pdb
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\obj\Debug\net10.0\ConsoleAppCalculatrice.genruntimeconfig.cache
+D:\Projets\revisionCSharp\ConsoleAppCalculatrice\obj\Debug\net10.0\ref\ConsoleAppCalculatrice.dll
